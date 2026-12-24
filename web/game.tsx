@@ -88,7 +88,7 @@ export function GamePage(props: { code: string; me: Member; onSwitchPlayer: () =
 							{error}
 						</p>
 					)}
-					{!active ? (
+					{!active && phase !== "over" ? (
 						<>
 							<h1>You're sitting out</h1>
 							<p>The game is carrying on without you.</p>
