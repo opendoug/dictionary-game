@@ -38,3 +38,7 @@ but keeps saved games. Git ignores `.env.local` and `.env.online`, so never forc
 - `web/`: the screens
 
 `npm test` runs the tests and `npm run check` looks for mistakes in the code.
+
+## License
+
+[MIT](LICENSE)
